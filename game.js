@@ -11,8 +11,10 @@ var mathoo=(Math.floor(Math.random() * 5 )+1);
      
     }
     else
-     document.write("lost" + guess);
+    {
+    document.write("lost" + guess);
     numofloss=numofloss+1;
+    }
 }
 document.write("<br><strong>Total Wins: " + numofwin + "</strong><br>");
 document.write("<strong>Total Losses: " + numofloss + "</strong>");
